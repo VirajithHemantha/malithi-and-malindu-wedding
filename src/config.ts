@@ -28,14 +28,6 @@ export const poruwa = {
   mapQuery: 'Amagi Aria, Negombo',
 };
 
-export const reception = {
-  title: 'Wedding Reception',
-  time: '6:00 PM to 11:00 PM',
-  venue: 'Silichester Grand Luxury Banquet Hall',
-  area: 'Veyangoda',
-  mapQuery: 'Silchester Grand Luxury Banquet Hall, Veyangoda',
-};
-
 export const mapEmbedUrl = (query: string) =>
   `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=15&ie=UTF8&output=embed`;
 export const mapLinkUrl = (query: string) =>

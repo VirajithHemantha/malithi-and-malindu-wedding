@@ -1,7 +1,7 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { Sparkles, Heart } from 'lucide-react';
-import { poruwa, reception, wedding } from '../config';
+import { poruwa, wedding } from '../config';
 import { currentGuest } from '../guest';
 import { FloatingPetals } from './FloatingPetals';
 
@@ -20,16 +20,11 @@ export const Hero: React.FC = () => {
         className="absolute inset-0 z-0 origin-center"
         style={{ y: y1, scale }}
       >
-        <video
-          src="/b.mp4"
-          poster="/b-poster.jpg"
-          autoPlay
-          muted
-          loop
-          playsInline
-          aria-label={`${wedding.bride} and ${wedding.groom}`}
+        <img
+          src="/y.jpg"
+          alt={`${wedding.bride} and ${wedding.groom}`}
           className="w-full h-full object-cover opacity-85"
-          style={{ objectPosition: 'center 4%' }}
+          style={{ objectPosition: 'center 45%' }}
         />
         {/* Soft elegant gradient overlays to ensure text readability & premium feel */}
         <div className="absolute inset-0 bg-gradient-to-t from-brand-ivory via-brand-ivory/50 to-brand-ivory/80" />
@@ -106,7 +101,7 @@ export const Hero: React.FC = () => {
       <div className="absolute left-6 sm:left-10 top-1/2 -translate-y-1/2 hidden lg:flex flex-col items-center gap-6 mix-blend-multiply opacity-70">
         <div className="w-[1px] h-24 bg-gradient-to-b from-transparent to-brand-beige-deep/50" />
         <p className="writing-mode-vertical text-[11px] uppercase tracking-[0.6em] text-brand-beige-deep font-semibold font-sans">
-          {poruwa.venue} • {reception.area}
+          {poruwa.venue} • {poruwa.area}
         </p>
         <div className="w-[1px] h-24 bg-gradient-to-t from-transparent to-brand-beige-deep/50" />
       </div>
